@@ -12,6 +12,9 @@ app.use(cors());
 
 app.use(express.json());
 
+// router was imported but not defined in index -- Task 2
+app.use("/api", router);
+
 const PORT = process.env.PORT || 5000;
 
 const connectDB = async () => {

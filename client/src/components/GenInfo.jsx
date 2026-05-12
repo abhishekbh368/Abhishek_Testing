@@ -91,9 +91,16 @@ export const Brands = () => {
   );
 };
 
-
 export const BestSellers = () => {
   const navigate = useNavigate();
+
+  // Data was not defined and was copied from brands -- Task 3
+  const data = [
+    { src: "/GenInfo/adidas.jpg", name: "Adidas", to: "/search/adidas" },
+    { src: "/GenInfo/nike.png", name: "Nike", to: "/search/nike" },
+    { src: "/GenInfo/skechers.jpg", name: "Skechers", to: "/search/skechers" },
+    { src: "/GenInfo/puma.jpg", name: "Puma", to: "/search/puma" },
+  ];
 
   return (
     <div className="flex flex-col items-center my-16 w-full">
